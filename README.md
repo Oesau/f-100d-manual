@@ -1,43 +1,5 @@
-# F-100D Manual
+# DCS F-104 Starfighter Manual
 
-[View Here](https://grinnellidesigns.github.io/f-100d-manual/)
+MkDocs Markdown conversion of the supplied Aerges / Eagle Dynamics version 1.0 manual. For simulation only. Text-only revision; original illustrations are not included.
 
-The F-100D manual is written in markdown. You can find a [cheatsheet here](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).
-
-![test-image](plane.png)
-
-Be sure to make use of links wherever possible to make it easy to navigate and put images where you would expect even if you don't have an image yet.
-
-The exact structure is to be discussed.
-
-![gif-test](src/Weapon_System/gunsight.gif)
-
-## Install
-
-`pip install mkdocs`
-
-`pip install mkdocs-print-site-plugin`
-
-## View
-
-`mkdocs serve --livereload`
-
-## Build
-
-`mkdocs build`
-
-> Note: for venv mkdocs can be run with `python -m mkodcs ...`
-
-Output html file is in site/print_page, material theme should be used for links to work.
-
-## Contributions
-
-Contributions are welcome. There are several ways to contribute:
-
-- Adding Text
-- Adding Images
-- Editing for grammar/spelling errors or other mistakes
-
-For significant contributions please please contact @Aeroshell1 (Aero) or @08jne01 (JNelson) to make sure work is not duplicated. Please match the general style and provide sources for any significant assertions.
-
-If you have not contributed to a github project before see [the guide here](https://github.com/DCS-OpenSource/dcs-opensource-modding-guide/blob/main/docs/contributing.md).
+Build with `mkdocs build` or preview with `mkdocs serve`.
